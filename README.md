@@ -1,1 +1,3 @@
 This is my first Portfolio. Including my CV, Business page (Akidah Gadgets) , Sicial activist fb page (Dr.Doom) , Youtube channel (Dr.Doom's Wisdom) And MY ALL activitist will discover here.....
+
+Website Link : https://tats-portfolio.netlify.app/
